@@ -1,0 +1,70 @@
+version: 1
+
+# Converted from Zenodo record 15126313 (https://zenodo.org/records/15126313).
+project:
+  id: isp-muratore-2025-bio-connectivity-rl
+  title: "Biological Connectivity Patterns as a Blueprint for Efficient Neural Architectures in Reinforcement Learning"
+  doi: 10.5281/zenodo.15126313
+  date: 2025-04-02
+  authors:
+  - name:
+      given: "Paolo"
+      family: "Muratore"
+    orcid: 0000-0003-4520-5950
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Zahra"
+      family: "Moradimanesh"
+    orcid: 0000-0003-1571-4666
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Ruman Ahmed"
+      family: "Shaikh"
+    orcid: 0009-0009-4306-6687
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Nima"
+      family: "Zargarnezhad"
+    orcid: 0009-0002-8553-7538
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Austin"
+      family: "Meek"
+    orcid: 0009-0006-9478-461X
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Ilya"
+      family: "Kuzovkin"
+    orcid: 0000-0001-6054-8607
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  keywords:
+  - "bio-inspired architectures"
+  - "neural networks scaling laws"
+  - "efficiency-performance trade-off"
+  github: https://github.com/impact-scholars/muratore-2025-bio-connectivity-rl
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/ax2jGl-P1po?feature=shared
+  - file: "ISP2025-Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/ax2jGl-P1po?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
