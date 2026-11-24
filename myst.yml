@@ -1,58 +1,64 @@
 version: 1
 
-# Converted from Zenodo record 15126313 (https://zenodo.org/records/15126313).
+# Converted from Zenodo record 15126313 (https://zenodo.org/records/15126313): manuscript PDF,
+# public summary, CRediT sheet, figure and code.
 project:
   id: isp-muratore-2025-bio-connectivity-rl
   title: "Biological Connectivity Patterns as a Blueprint for Efficient Neural Architectures in Reinforcement Learning"
   doi: 10.5281/zenodo.15126313
   date: 2025-04-02
   authors:
-  - name:
-      given: "Paolo"
-      family: "Muratore"
+  - name: Paolo Muratore
     orcid: 0000-0003-4520-5950
+    email: muratore.paolo95@gmail.com
+    corresponding: true
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Zahra"
-      family: "Moradimanesh"
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - École Polytechnique Fédérale de Lausanne (EPFL), Switzerland
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization, Writing - review & editing]
+  - name: Zahra Moradimanesh
     orcid: 0000-0003-1571-4666
+    email: zahra.moradimanesh@gmail.com
+    corresponding: true
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Ruman Ahmed"
-      family: "Shaikh"
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    roles: [Conceptualization, Investigation, Methodology, Project administration, Writing - original draft, Writing - review & editing]
+  - name: Ruman Ahmed Shaikh
     orcid: 0009-0009-4306-6687
+    email: s.k.ruman.0@gmail.com
+    corresponding: true
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Nima"
-      family: "Zargarnezhad"
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - WatsonX CoE, Client Engineering, IBM, India
+    roles: [Conceptualization, Data curation, Investigation, Methodology, Software]
+  - name: Nima Zargarnezhad
     orcid: 0009-0002-8553-7538
+    email: nzargarn@uwo.ca
+    corresponding: true
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Austin"
-      family: "Meek"
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - Department of Psychology, Western University, Canada
+    roles: [Conceptualization, Investigation, Methodology, Project administration, Writing - original draft, Writing - review & editing]
+  - name: Austin Meek
     orcid: 0009-0006-9478-461X
+    email: ajmeek@udel.edu
+    corresponding: true
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Ilya"
-      family: "Kuzovkin"
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - Department of Computer and Information Sciences, University of Delaware, USA
+    roles: [Conceptualization, Investigation, Methodology, Writing - original draft, Writing - review & editing]
+  - name: Ilya Kuzovkin
     orcid: 0000-0001-6054-8607
+    email: ilya@neurotechlab.ai
+    corresponding: true
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - Neurotech Lab, Sydney, Australia
+    roles: [Conceptualization, Supervision, Writing - review & editing]
   keywords:
-  - "bio-inspired architectures"
-  - "neural networks scaling laws"
-  - "efficiency-performance trade-off"
+  - bio-inspired architectures
+  - neural networks scaling laws
+  - efficiency-performance trade-off
   github: https://github.com/impact-scholars/muratore-2025-bio-connectivity-rl
   bibliography:
   - bib.bib
@@ -60,11 +66,11 @@ project:
   - file: index.md
   downloads:
   - title: Seminar Presentation
-    url: https://youtu.be/ax2jGl-P1po?feature=shared
-  - file: "ISP2025-Code.zip"
+    url: https://www.youtube.com/watch?v=ax2jGl-P1po
+  - file: ISP2025-Code.zip
     title: Code
   options:
-    youtube: https://youtu.be/ax2jGl-P1po?feature=shared
+    youtube: https://www.youtube.com/watch?v=ax2jGl-P1po
     oaktree-sapling:
       version: v0.4.0-dev.12
       edition: isp-micropublication-2024
