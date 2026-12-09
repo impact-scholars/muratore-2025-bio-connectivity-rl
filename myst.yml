@@ -1,33 +1,75 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15126313 (https://zenodo.org/records/15126313): manuscript PDF,
+# public summary, CRediT sheet, figure and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-muratore-2025-bio-connectivity-rl
+  title: "Biological Connectivity Patterns as a Blueprint for Efficient Neural Architectures in Reinforcement Learning"
+  doi: 10.5281/zenodo.15126313
+  date: 2025-04-02
+  authors:
+  - name: Paolo Muratore
+    orcid: 0000-0003-4520-5950
+    email: muratore.paolo95@gmail.com
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - École Polytechnique Fédérale de Lausanne (EPFL), Switzerland
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization, Writing - review & editing]
+  - name: Zahra Moradimanesh
+    orcid: 0000-0003-1571-4666
+    email: zahra.moradimanesh@gmail.com
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    roles: [Conceptualization, Investigation, Methodology, Project administration, Writing - original draft, Writing - review & editing]
+  - name: Ruman Ahmed Shaikh
+    orcid: 0009-0009-4306-6687
+    email: s.k.ruman.0@gmail.com
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - WatsonX CoE, Client Engineering, IBM, India
+    roles: [Conceptualization, Data curation, Investigation, Methodology, Software]
+  - name: Nima Zargarnezhad
+    orcid: 0009-0002-8553-7538
+    email: nzargarn@uwo.ca
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - Department of Psychology, Western University, Canada
+    roles: [Conceptualization, Investigation, Methodology, Project administration, Writing - original draft, Writing - review & editing]
+  - name: Austin Meek
+    orcid: 0009-0006-9478-461X
+    email: ajmeek@udel.edu
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - Department of Computer and Information Sciences, University of Delaware, USA
+    roles: [Conceptualization, Investigation, Methodology, Writing - original draft, Writing - review & editing]
+  - name: Ilya Kuzovkin
+    orcid: 0000-0001-6054-8607
+    email: ilya@neurotechlab.ai
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc., USA
+    - Neurotech Lab, Sydney, Australia
+    roles: [Conceptualization, Supervision, Writing - review & editing]
+  keywords:
+  - bio-inspired architectures
+  - neural networks scaling laws
+  - efficiency-performance trade-off
   github: https://github.com/impact-scholars/muratore-2025-bio-connectivity-rl
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://www.youtube.com/watch?v=ax2jGl-P1po
+  - file: ISP2025-Code.zip
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://www.youtube.com/watch?v=ax2jGl-P1po
     oaktree-sapling:
       edition: isp-micropublication-2024
